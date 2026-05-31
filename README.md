@@ -48,7 +48,7 @@ FileForge/
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Debojyoti-hub-tech/fileforge
 cd FileForge
 ```
 
