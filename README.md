@@ -116,6 +116,4 @@ Files are stored relative to the directory from which the script is executed.
 
 ## License
 
-This project is open-source and available for educational and personal use.
-
-For suggestions, improvements, or contributions, feel free to fork the project and submit a pull request.
+This project is licensed under the MIT License. See the LICENSE file for details.
